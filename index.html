@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10243b">
+  <meta name="description" content="المدرسة الذكية المصرية: منصة تعليمية مجانية لمساعدة طلاب الإعدادية والبكالوريا ومتابعة أولياء الأمور.">
+  <title>SMART ACADEMY | المدرسة الذكية المصرية</title>
+  <style>
+    :root{--navy:#10243b;--blue:#2563eb;--teal:#0f766e;--ink:#172033;--muted:#64748b;--line:#e2e8f0;--bg:#f5f8fc;--white:#fff;--gold:#f4b740}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.7}
+    a{color:inherit;text-decoration:none}button,select{font:inherit}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:var(--navy);color:#fff;padding:16px 0}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:19px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#60a5fa,#14b8a6);display:grid;place-items:center;color:#08243b;font-weight:900;font-size:22px}.navlinks{display:flex;gap:22px;color:#dbeafe;font-size:14px}.navlinks a:hover{color:#fff}.pill{border:1px solid #ffffff55;border-radius:99px;padding:5px 12px;font-size:12px;color:#d1fae5}
+    .hero{background:radial-gradient(circle at 15% 20%,#245a82 0,transparent 34%),linear-gradient(125deg,#10243b,#173e5a);color:white;padding:66px 0 72px}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:42px}.eyebrow{color:#93c5fd;font-size:13px;font-weight:700;letter-spacing:.3px}.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.25;margin:12px 0}.hero p{color:#dbeafe;max-width:650px;margin:0 0 24px}.actions{display:flex;flex-wrap:wrap;gap:12px}.btn{border:0;border-radius:12px;padding:12px 20px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}.primary{background:#fff;color:#12304b}.secondary{background:#ffffff16;color:#fff;border:1px solid #ffffff55}.hero-card{background:#ffffff12;border:1px solid #ffffff30;border-radius:22px;padding:23px;backdrop-filter:blur(8px)}.hero-card .big{font-size:42px}.hero-card h3{margin:4px 0 8px}.hero-card p{font-size:14px;margin:0;color:#dbeafe}.mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}.stat{background:#ffffff12;border-radius:12px;padding:12px}.stat b{display:block;font-size:19px}.stat span{font-size:12px;color:#dbeafe}
+    section{padding:48px 0}.section-head{text-align:center;margin-bottom:25px}.section-head h2{margin:0 0 7px;font-size:27px;color:var(--navy)}.section-head p{margin:0;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 25px #0f172a08}.icon{width:46px;height:46px;border-radius:14px;background:#eaf2ff;color:var(--blue);display:grid;place-items:center;font-size:23px;margin-bottom:12px}.card h3{margin:0 0 5px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:14px}.stages{display:grid;grid-template-columns:1fr 1fr;gap:18px}.stage{background:white;border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;gap:16px}.stage .icon{flex:0 0 48px}.stage h3{margin:0;color:var(--navy)}.stage p{margin:4px 0 0;color:var(--muted);font-size:14px}
+    .demo{background:#eaf1f8}.demo-box{background:white;border:1px solid var(--line);border-radius:20px;padding:24px;max-width:760px;margin:auto}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}.field select{width:100%;padding:11px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;color:var(--ink)}.result{margin-top:16px;background:#f0fdfa;border:1px solid #99f6e4;padding:14px;border-radius:12px;color:#115e59;display:none}.result.show{display:block}.note{font-size:12px;color:var(--muted);margin-top:13px}
+    .principles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.principle{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center;font-size:14px;font-weight:700;color:var(--navy)}.principle span{display:block;font-size:23px;margin-bottom:6px}
+    footer{background:#0b1b2d;color:#dbeafe;padding:28px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.foot small{color:#9fb3c8}
+    @media(max-width:760px){.navlinks{display:none}.hero{padding:48px 0}.hero-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.stages{grid-template-columns:1fr}.principles{grid-template-columns:1fr 1fr}.fields{grid-template-columns:1fr}.hero-card{max-width:480px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="logo">S</span><span>SMART ACADEMY<br><small style="font-size:11px;font-weight:400;color:#bfdbfe">المدرسة الذكية المصرية</small></span></a>
+    <nav class="navlinks"><a href="#about">عن المدرسة</a><a href="#stages">المراحل الدراسية</a><a href="#features">مميزاتنا</a><a href="#demo">استكشف المنصة</a></nav>
+    <span class="pill">مجانية في مرحلة الإطلاق</span>
+  </div>
+</header>
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">تعلم أفضل · متابعة أسهل · فرصة متاحة للجميع</div>
+        <h1>مدرستك الذكية،<br>رفيقك في رحلة التعلم</h1>
+        <p>منصة تعليمية مصرية تساعد طلاب المرحلة الإعدادية والبكالوريا على الفهم والمذاكرة والتدريب، وتمنح أولياء الأمور رؤية واضحة لتقدم أبنائهم — مجانًا في مرحلة الإطلاق.</p>
+        <div class="actions"><a class="btn primary" href="#demo">استكشف المنصة <span>←</span></a><a class="btn secondary" href="#about">تعرف على الفكرة</a></div>
+      </div>
+      <div class="hero-card">
+        <div class="big">🎓</div><h3>التعلم خطوة بخطوة</h3><p>شرح مبسط، تدريب تفاعلي، تنظيم للمذاكرة، ومتابعة تعليمية مبنية على إنجازات الطالب الفعلية.</p>
+        <div class="mini-stats"><div class="stat"><b>مجاني</b><span>دون اشتراكات</span></div><div class="stat"><b>للأسرة</b><span>متابعة أوضح</span></div></div>
+      </div>
+    </div>
+  </div>
+  <section id="about"><div class="wrap"><div class="section-head"><h2>لماذا SMART ACADEMY؟</h2><p>لأن رحلة الطالب تحتاج إلى مساعدة، والأسرة تحتاج إلى متابعة يمكن الاعتماد عليها.</p></div>
+    <div class="cards">
+      <article class="card"><div class="icon">📚</div><h3>مساعدة الطالب</h3><p>محتوى منظم وأدوات تساعده على فهم الدروس والتدرب عليها وبناء عادة مذاكرة مستقرة.</p></article>
+      <article class="card"><div class="icon">🧭</div><h3>تنظيم المذاكرة</h3><p>خطة تعلم ومهام واضحة تساعد الطالب على تقسيم أهدافه ومتابعة ما أنجزه.</p></article>
+      <article class="card"><div class="icon">👨‍👩‍👧</div><h3>مساندة ولي الأمر</h3><p>تقارير تقدم واضحة تساعد الأسرة على معرفة الدروس والأنشطة والمهارات التي تحتاج إلى دعم.</p></article>
+    </div>
+  </div></section>
+  <section id="stages" style="background:#fff"><div class="wrap"><div class="section-head"><h2>مراحلنا التعليمية</h2><p>منصة واحدة تستوعب أكثر من مرحلة ومسار دراسي.</p></div>
+    <div class="stages"><article class="stage"><div class="icon">🏫</div><div><h3>المرحلة الإعدادية</h3><p>الصف الأول الإعدادي، الثاني الإعدادي، والثالث الإعدادي.</p></div></article><article class="stage"><div class="icon">🎓</div><div><h3>البكالوريا المصرية</h3><p>السنوات الدراسية والمسارات والتخصصات وفق المناهج الرسمية المعتمدة.</p></div></article></div>
+  </div></section>
+  <section id="features"><div class="wrap"><div class="section-head"><h2>مبادئنا</h2><p>التعليم أولًا، وخصوصية الطالب جزء أساسي من التصميم.</p></div>
+    <div class="principles"><div class="principle"><span>🆓</span>مجانية عند الإطلاق</div><div class="principle"><span>🔒</span>خصوصية وحماية</div><div class="principle"><span>🤝</span>دعم الأسرة</div><div class="principle"><span>🌱</span>تعلم مستمر</div></div>
+  </div></section>
+  <section class="demo" id="demo"><div class="wrap"><div class="section-head"><h2>استكشف المسار الدراسي</h2><p>نموذج تجريبي لواجهة اختيار المرحلة والصف، دون إنشاء حساب أو حفظ بيانات.</p></div>
+    <div class="demo-box"><div class="fields"><div class="field"><label for="stage">المرحلة التعليمية</label><select id="stage"><option value="prep">المرحلة الإعدادية</option><option value="bac">البكالوريا المصرية</option></select></div><div class="field"><label for="grade">الصف الدراسي</label><select id="grade"><option>الأول الإعدادي</option><option>الثاني الإعدادي</option><option>الثالث الإعدادي</option></select></div></div><div class="result" id="result" aria-live="polite"></div><p class="note">هذه نسخة واجهة أولية. التسجيل، المناهج، حسابات الطلاب، التقارير، والذكاء الاصطناعي ستضاف في مراحل التطوير التالية.</p></div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>SMART ACADEMY</strong><br><small>المدرسة الذكية المصرية</small></div><small>مبادرة تعليمية مستقلة · مجانية في مرحلة الإطلاق</small></div></footer>
+<script>
+  const stage=document.getElementById('stage'),grade=document.getElementById('grade'),result=document.getElementById('result');
+  function refresh(){const isBac=stage.value==='bac';grade.innerHTML=isBac?'<option>السنة الأولى بكالوريا</option><option>السنة الثانية بكالوريا</option><option>السنة الثالثة بكالوريا</option>':'<option>الأول الإعدادي</option><option>الثاني الإعدادي</option><option>الثالث الإعدادي</option>';result.classList.add('show');result.textContent='تم اختيار '+(isBac?'مرحلة البكالوريا المصرية':'المرحلة الإعدادية')+' — '+grade.value+'. هذه معاينة فقط، وسيتم ربط الاختيار بملف الطالب بعد بناء نظام الحسابات.';}
+  stage.addEventListener('change',refresh);grade.addEventListener('change',refresh);refresh();
+</script>
+</body>
+</html>
