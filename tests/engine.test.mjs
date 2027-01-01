@@ -75,3 +75,25 @@ test("grading computes score without exposing answer keys", () => {
   assert.equal(result.score, 33.33);
   assert.equal("answerKeyByQuestionId" in result, false);
 });
+
+import { validateSessionTransition, validateSessionSubmission } from "../engine/sessions.js";
+
+test("session lifecycle only moves forward", () => {
+  assert.equal(validateSessionTransition("in_progress", "submitted"), true);
+  assert.throws(() => validateSessionTransition("graded", "in_progress"), /Invalid session transition/);
+});
+
+test("session submission checks ownership and option-question membership", () => {
+  const session = { user_id: "student-1", lesson_id: 58, status: "in_progress" };
+  const questions = [{ id: 4, options: [{ id: 40 }, { id: 41 }] }];
+  assert.deepEqual(
+    validateSessionSubmission({
+      session, studentUserId: "student-1", lessonId: 58,
+      answers: [{ question_id: 4, selected_option_id: 41 }], questions
+    }),
+    { accepted_answers: 1, unanswered_questions: 0 }
+  );
+  assert.throws(() => validateSessionSubmission({
+    session, studentUserId: "student-2", lessonId: 58, answers: [], questions
+  }), /ownership/);
+});
